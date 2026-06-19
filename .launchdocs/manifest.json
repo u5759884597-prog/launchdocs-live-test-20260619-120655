@@ -1,0 +1,124 @@
+{
+  "schema": "launchdocs_manifest_v1",
+  "pack_id": "github:launchcart",
+  "product_hash": "7bf740bd4d1a2b8ff309bcf9d39efc666fcdf70c7c9b1d4c47c42f42f8d37151",
+  "pack_hash": "634f94fd7eae6d76175e5fc9cfb3da7cb8bad272c7d4e7b05270c48984a9b508",
+  "generated_at": "2026-06-19T12:19:45Z",
+  "generator_version": "3.0.0-rc1",
+  "installed_files": [
+    {
+      "path": "README.md",
+      "hash": "defddfed6e2c4c188b5dcfb688e28476230a92d67b377314638852dd4b0e39f0",
+      "source_doc": "github_readme",
+      "managed_by_launchdocs": true
+    },
+    {
+      "path": "LICENSE",
+      "hash": "7f09114f740087cb9e8953c4ba9f580c9c25cbfe0cfdcb615af624c63d237baa",
+      "source_doc": "github_license",
+      "managed_by_launchdocs": true
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "hash": "7d81fe676d16ef8e2d9d1775c8cf669caeb468c0671f6b85cd22445dcc73f017",
+      "source_doc": "github_contributing",
+      "managed_by_launchdocs": true
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "hash": "a38ba163a3a08df41c2a9ea96435e76f84cf968b5acf915e95e0188d125f17a8",
+      "source_doc": "github_code_of_conduct",
+      "managed_by_launchdocs": true
+    },
+    {
+      "path": "SECURITY.md",
+      "hash": "7752d7bc579c153dc706906a6e9e20c0fd1d6cec58c49636e973ae89ea95705d",
+      "source_doc": "github_security",
+      "managed_by_launchdocs": true
+    },
+    {
+      "path": "SUPPORT.md",
+      "hash": "3f50d6531d6cb0f5d0c6f0a84ad9f19c7035ec2cdc25a41c6f2c82aeaa0d6ad1",
+      "source_doc": "github_support",
+      "managed_by_launchdocs": true
+    },
+    {
+      "path": "ROADMAP.md",
+      "hash": "f25e83ee958c015996bdeab2ca3742c4b51abc7886edc3b74948cfe8a1e00ebf",
+      "source_doc": "github_roadmap",
+      "managed_by_launchdocs": true
+    },
+    {
+      "path": "CHANGELOG.md",
+      "hash": "da0727588378b85ff5940485226e01eb865eaec99b11ee452f35c51590f0a255",
+      "source_doc": "github_changelog",
+      "managed_by_launchdocs": true
+    },
+    {
+      "path": "docs/QUICKSTART.md",
+      "hash": "b5b7f9a2cd84ff5ac5a8a363ff2b0d0e2db8903f4eff98b6b541bbb7c3ace79b",
+      "source_doc": "github_quickstart",
+      "managed_by_launchdocs": true
+    },
+    {
+      "path": "docs/FAQ.md",
+      "hash": "7981b394d504bae3668f022218f357f81846b1a1af67fbf2fa33b28e6c93fadc",
+      "source_doc": "github_faq",
+      "managed_by_launchdocs": true
+    },
+    {
+      "path": "docs/EXAMPLES.md",
+      "hash": "af3b18de3711f25237a5548fbae82b300d9a5160bd91d48241abe8f9e7bf0582",
+      "source_doc": "github_examples",
+      "managed_by_launchdocs": true
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
+      "hash": "e0e5bc98d023c3b7226a37992661219cf043d5c54bf87373d1b6df00c33aa8df",
+      "source_doc": "github_issue_form_bug",
+      "managed_by_launchdocs": true
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature_request.yml",
+      "hash": "031c1e325edd3f6489aeb667c0c9474944b2ac7f164e95bc315c408cfe5e874e",
+      "source_doc": "github_issue_form_feature",
+      "managed_by_launchdocs": true
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/question.yml",
+      "hash": "60cc98d06a1ca2a3a66455e3d9024cd7130e215f947c4f662f329d82bf58fe74",
+      "source_doc": "github_issue_form_question",
+      "managed_by_launchdocs": true
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "hash": "be6ecfb48efe268701ef96691608fa085a5a003cc8b3f19b8f180566f3a23b64",
+      "source_doc": "github_issue_form_config",
+      "managed_by_launchdocs": true
+    },
+    {
+      "path": ".github/pull_request_template.md",
+      "hash": "9998ec254dd898fdab29aeefc861787023969d07e5cf8523feac2b64bd496d9f",
+      "source_doc": "github_pr_template",
+      "managed_by_launchdocs": true
+    },
+    {
+      "path": ".launchdocs/manifest.json",
+      "hash": "6b3849ad0f9e357b8705fdee9926d527669e83d1307e02a5fcdcfbdcd20dcb21",
+      "source_doc": "launchdocs_manifest",
+      "managed_by_launchdocs": true
+    },
+    {
+      "path": ".launchdocs/claim_matrix.json",
+      "hash": "f4cb9b6f5f596b67fb73a5abdb935f872922d0352463f683d8d591afc3e66491",
+      "source_doc": "launchdocs_claim_matrix",
+      "managed_by_launchdocs": true
+    },
+    {
+      "path": ".launchdocs/validation_report.json",
+      "hash": "453760f917aeecfd7195a3919f9392f627cc28d7af4132701db7391da98868e8",
+      "source_doc": "launchdocs_validation_report",
+      "managed_by_launchdocs": true
+    }
+  ]
+}
